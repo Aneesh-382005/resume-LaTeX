@@ -64,6 +64,13 @@
       \textit{\small#3} & \textit{\small #4} \\
     \end{tabular*}\vspace{-7pt}
 }
+% Compact: role + company on one line, location + dates on the other side -- saves a row vs. \resumeSubheading.
+\newcommand{\resumeSubheadingCompact}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1}, #2 & \textit{\small #3 | #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
 \newcommand{\resumeProjectHeading}[2]{
     \item
     \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
@@ -102,18 +109,18 @@
 \section{Experience}
   \resumeSubHeadingListStart
 
-\resumeSubheading
-    {\clickable{https://www.eventpin.com/}{EventPin, Inc.}}{Sept 2026 -- Jan 2027}
-    {Software Engineering Intern}{Holland, OH}
+\resumeSubheadingCompact
+    {Software Engineering Intern}{\clickable{https://www.eventpin.com/}{EventPin, Inc.}}
+    {Holland, OH}{Sept 2026 -- Jan 2027}
     \resumeItemListStart
         \resumeItem{Found the most cost-effective option for the team's cloud needs, then stood up the Oracle Cloud server running the pipeline and classifier under a hard overspend-blocking quota.}
-        \resumeItem{Fine-tuned a transformer classifier to auto-categorize events, validated against \textbf{4,141} real review decisions after launch with a \textbf{98.5\%} match rate.}
-        \resumeItem{Replaced manual review rules with an automated pipeline, cutting weekly events needing review from \textbf{116 to 22}.}
+        \resumeItem{Fine-tuned a transformer classifier to auto-categorize events, matching the reviewer's category on \textbf{90.4\%} of \textbf{3,368} real kept events in a December run.}
+        \resumeItem{Automated the manual spreadsheet cleanup (time-zone fixes, de-duplication, multi-day merges) a reviewer previously did by hand, row by row, on every scrape.}
     \resumeItemListEnd
 
-\resumeSubheading
-    {University of Toledo Learning Enhancement Center}{Sept 2026 -- Present}
-    {Computer Science Tutor}{Toledo, OH}
+\resumeSubheadingCompact
+    {Computer Science Tutor}{University of Toledo Learning Enhancement Center}
+    {Toledo, OH}{Sept 2026 -- Present}
     \resumeItemListStart
         \resumeItem{Course tutor for Non-Linear Data Structures, Software Engineering, and DBMS.}
     \resumeItemListEnd
@@ -178,17 +185,15 @@
   {\textbf{Open Source Contributions}}
   {\hfill\small\textcolor{Gray}{Rust, TypeScript}}
 \resumeItemListStart
-  \resumeItem{Designed and shipped \textbf{\clickable{https://github.com/rust-lang/rustup/pull/4986}{\texttt{rustup doc --serve}}} to \textbf{rust-lang/rustup}, fixing sandboxed-browser \texttt{file://} doc-access failures; merged after maintainer review.}
+  \resumeItem{Designed and shipped \textbf{\clickable{https://github.com/rust-lang/rustup/pull/4986}{\texttt{rustup doc --serve}}} to \textbf{rust-lang/rustup} in Rust, fixing sandboxed-browser \texttt{file://} doc-access failures; merged after maintainer review.}
   \resumeItem{Fixed local-model validation in an open-source AI coding CLI (\textbf{\clickable{https://github.com/ultraworkers/claw-code/pull/3271}{merged PR}}) so legitimate local model names work, while keeping remote routing strict enough that a typo can't hit a paid API.}
 \resumeItemListEnd
 
-\resumeSubheading
-  {Association for Computing Machinery (ACM), Thapar Chapter}{Nov 2023 -- May 2025}
-  {Executive Board Member \& Machine Learning Bootcamp Lead}{}
-
+\resumeSubheadingCompact
+  {President}{Association for Computing Machinery (ACM), University of Toledo Chapter}
+  {Toledo, OH}{Nov 2026 -- Present}
   \resumeItemListStart
-    \resumeItem{Organized Hacklipse 2024, ACM Thapar's hackathon, for \textbf{300+ participants}.}
-    \resumeItem{Led ACM's Machine Learning Bootcamp curriculum, mentoring \textbf{100+ students} weekly.}
+    \resumeItem{Proposed and ran \textbf{\clickable{https://events.mlh.com/events/15562-hacktoberfest-meetup-toledo-x-acm-utoledo}{Hacktoberfest Meetup Toledo}}, an MLH-recognized event.}
   \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -217,12 +222,6 @@
 
 
 \resumeSubHeadingListEnd
-
-%-----------ACHIEVEMENTS-----------
-\section{Achievements}
-  \resumeItemListStart
-    \resumeItem{\textbf{Runner-up}, NVIDIA SatHack Open Innovation (\textbf{1500+} entrants) \textbf{|} Best Use Case, ACM Projectathon 2024.}
-  \resumeItemListEnd
 
 
 
